@@ -69,7 +69,9 @@ def main():
  xs=[.24,.43,.62,.81]
  for x,label in zip(xs,['Functional-state\nprojection','Year-5\npopulation','Theoretical\nservice needs','Affordability-\nadjusted demand']):box(x,.73,.16,.14,label,fc='#EFF6ED',ec='#6D9870')
  for x in xs[:-1]:arrow((x+.16,.80),(x+.19,.80))
- arrow((.19,.79),(.24,.80));arrow((.19,.57),(.24,.75))
+ arrow((.19,.79),(.24,.80))
+ ax.plot([.19,.22,.22,.70],[.57,.57,.69,.69],color='#39434B',lw=.65)
+ arrow((.70,.69),(.70,.73))
  ax.text(.60,.63,'Stage 2: response-consistent location and allocation',ha='center',fontsize=7,fontweight='bold',color='#326785')
  xs2=[.24,.39,.54,.69,.84]
  labels=['Station\nencoding','Budget\nhandling','Consistent\nallocation','Search\noperators','Best policy\nplan']
