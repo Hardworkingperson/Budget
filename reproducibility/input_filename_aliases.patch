@@ -1,0 +1,19 @@
+--- experiment_source.py
++++ public_source.py
+@@ -87,11 +87,11 @@
+ def _input_path(directory, logical, required=True):
+     directory=Path(directory)
+     aliases={
+-        "community":("community.xlsx","附件1：小区基础数据.xlsx","附件1.xlsx"),
+-        "services":("services.xlsx","附件2.xlsx","附件2：服务需求数据.xlsx"),
+-        "stations":("stations.xlsx","附件3：服务站建设与运营成本.xlsx","附件3.xlsx"),
+-        "distances":("distances.xlsx","附件4：小区间距离矩阵.xlsx","附件4.xlsx"),
+-        "scoring":("scoring.xlsx","附件5：满意度评分规则.xlsx","附件5.xlsx"),
++        "community":("community.xlsx","community_basic_data.xlsx","附件1：小区基础数据.xlsx","附件1.xlsx"),
++        "services":("services.xlsx","service_demand_data.xlsx","附件2.xlsx","附件2：服务需求数据.xlsx"),
++        "stations":("stations.xlsx","station_construction_and_operation_cost.xlsx","附件3：服务站建设与运营成本.xlsx","附件3.xlsx"),
++        "distances":("distances.xlsx","inter_community_distance_matrix.xlsx","附件4：小区间距离矩阵.xlsx","附件4.xlsx"),
++        "scoring":("scoring.xlsx","satisfaction_scoring_rules.xlsx","附件5：满意度评分规则.xlsx","附件5.xlsx"),
+         "q1":("q1_baseline.xlsx","第一问结果_模型版.xlsx"),
+     }
+     for name in aliases[logical]:

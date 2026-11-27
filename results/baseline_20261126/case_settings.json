@@ -1,0 +1,35 @@
+{
+  "settings": {
+    "coverage_weight": 10.0,
+    "lower_guard": 1e-06,
+    "local_move_limit": 30,
+    "swaps": true
+  },
+  "search": {
+    "population": 60,
+    "generations": 80,
+    "crossover": 0.85,
+    "mutation": 0.1,
+    "elites": 4,
+    "nsga_population": 80,
+    "nsga_generations": 100,
+    "nsga_objectives": 2,
+    "greedy_restarts": 6
+  },
+  "radius": 1000.0,
+  "distance_score_cutoff": 1000.0,
+  "distance_weight": 0.4,
+  "capacity_factor": 1.0,
+  "transition_factor": 1.0,
+  "budget_wan": 120.0,
+  "kernel_preprocessing_seconds": 0.008486699998684344,
+  "model_change": "response-consistent insertion and improving local moves; no old capped fixed-point loop",
+  "algorithms": [
+    "bpga",
+    "enum",
+    "ga",
+    "greedy",
+    "joint",
+    "nsga"
+  ]
+}

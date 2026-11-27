@@ -1,0 +1,60 @@
+{
+  "started": "2026-11-26T15:51:26.328522+08:00",
+  "python": "3.11.5 (tags/v3.11.5:cce6ba9, Aug 24 2023, 14:38:34) [MSC v.1936 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "logical_cpus": 16,
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.2",
+    "scipy": "1.16.1",
+    "pulp": "3.3.1",
+    "openpyxl": "3.1.5",
+    "matplotlib": "3.10.0"
+  },
+  "ci_method": "scipy_student_t",
+  "experiment_arguments": {
+    "mode": "full",
+    "runs": 30,
+    "seed": 2026,
+    "population": null,
+    "generations": null,
+    "nsga_population": null,
+    "nsga_generations": null,
+    "nsga_objectives": 2,
+    "greedy_restarts": 6,
+    "algorithms": [
+      "bpga",
+      "enum",
+      "ga",
+      "greedy",
+      "joint",
+      "nsga"
+    ],
+    "solver_seconds": 300.0,
+    "mip_gap": 0.0,
+    "weight": 10.0,
+    "budget": 120.0,
+    "radius": 1000.0,
+    "distance_weight": 0.4,
+    "lower_guard": 1e-06,
+    "local_moves": 30,
+    "no_swaps": false,
+    "rebuild_forecast": true,
+    "plots": true,
+    "solver_backend": "auto",
+    "solver_log": false,
+    "sensitivity_reference": "joint",
+    "sensitivity_group": "all",
+    "search": {
+      "population": 60,
+      "generations": 80,
+      "crossover": 0.85,
+      "mutation": 0.1,
+      "elites": 4,
+      "nsga_population": 80,
+      "nsga_generations": 100,
+      "nsga_objectives": 2,
+      "greedy_restarts": 6
+    }
+  }
+}

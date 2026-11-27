@@ -1,0 +1,27 @@
+[
+  {
+    "public_filename": "community_basic_data.xlsx",
+    "experiment_filename": "附件1：小区基础数据.xlsx",
+    "sha256": "995ea954fece5f39552c6130579c3c1d129c5c2fa65f50dad60d686a0ae2fbad"
+  },
+  {
+    "public_filename": "service_demand_data.xlsx",
+    "experiment_filename": "附件2.xlsx",
+    "sha256": "15b3c8dda1de2cbf984783183d66acbf7786db79fbc940c2136a48efb59e1fcf"
+  },
+  {
+    "public_filename": "station_construction_and_operation_cost.xlsx",
+    "experiment_filename": "附件3：服务站建设与运营成本.xlsx",
+    "sha256": "d2219e11f0a3bd37a6befce9a39580c71c621af0c35e987736a4a85774cdb713"
+  },
+  {
+    "public_filename": "inter_community_distance_matrix.xlsx",
+    "experiment_filename": "附件4：小区间距离矩阵.xlsx",
+    "sha256": "c8814bcd0eac64ce47a08b454f0dbb45c769f72860065d1b0866032e270e1b6a"
+  },
+  {
+    "public_filename": "satisfaction_scoring_rules.xlsx",
+    "experiment_filename": "附件5：满意度评分规则.xlsx",
+    "sha256": "e3d2533b02b6698e187c7fcf320e34177ca3e7f4d518715b6334b585f9dbe113"
+  }
+]

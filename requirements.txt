@@ -1,0 +1,7 @@
+# Versions used in the completed baseline experiment; no environment is created automatically.
+numpy==2.4.6
+pandas==2.2.2
+openpyxl==3.1.5
+scipy==1.16.1
+matplotlib==3.10.0
+pulp==3.3.1

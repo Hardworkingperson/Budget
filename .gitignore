@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.idea/
+.venv/
+venv/
+ICORES_results/
+release_quick_check/
+*.log
+*.aux
+*.synctex.gz
+.DS_Store
+Thumbs.db

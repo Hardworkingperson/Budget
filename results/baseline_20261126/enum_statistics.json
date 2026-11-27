@@ -1,0 +1,12 @@
+{
+  "seconds": 99.46191480000016,
+  "raw_space": 1048576,
+  "budget_feasible_plans": 15208,
+  "reference_kind": "enumerated_response_consistent_allocation_policy",
+  "tie_tolerance": 1e-06,
+  "evaluation_requests": 15208,
+  "cache_hits": 0,
+  "unique_plan_evaluations": 15208,
+  "allocation_evaluations": 15208,
+  "budget_rejections": 0
+}

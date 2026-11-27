@@ -1,0 +1,7 @@
+{
+  "experiment_source_sha256": "72db02113ed95c86d5e2b878b2170bb223d349b657f4f28803becc20f59b7bef",
+  "public_source_sha256": "d2d26ae6e16abd48c229dec589db625222435aa0f4cf326b634e664a77652dd6",
+  "only_change": "Added five existing public repository workbook filenames as input aliases. No mathematical, allocation, search, solver or statistical change.",
+  "experiment_date": "2026-11-26",
+  "publication_preparation_date": "2026-11-27"
+}
