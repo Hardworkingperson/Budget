@@ -87,3 +87,21 @@ The optional `--mode sensitivity` implementation is provided for future analyses
 ## 中文快速说明
 
 本仓库是2026年电工杯B题的论文复现实验材料。保留五个英文名Excel附件，把单文件代码放在同一目录，在PyCharm原环境直接运行即可；默认正式运行，快速检查可将顶部 `RUN_MODE` 改为 `"quick"`。本次正式结果是四种算法各30次，另有联合MILP及建设方案枚举。枚举分配规则基准不等于联合全局最优，不能把BP-GA的27/30写成“27次得到联合全局最优”。参数来源和实际含义见 `PARAMETERS.md`，结果见 `results/baseline_20261126`。
+
+## Full visualizations, without rerunning the experiment
+
+The optimization script's default `MAKE_PLOTS = True` retains its original `algorithm_summary.pdf/png` and `search_trajectories.pdf/png` outputs. The complete figure set is now also archived in [figures](figures), including a [14-page figure catalogue](figures/All_current_figures.pdf). The two original run outputs are preserved in `figures/original_run_outputs/`.
+
+Run the additional Python script to rebuild all 14 figures from completed records:
+
+```bash
+python plot_paper_figures.py
+# Or select your existing completed experiment and original data directory:
+python plot_paper_figures.py --results "path/to/completed_run" --inputs "path/to/workbooks" --output "path/to/figure_exports"
+```
+
+This uses existing NumPy, pandas, openpyxl and matplotlib, without installing packages or rerunning optimization. Outputs include editable SVGs, vector PDFs, PNG previews, source-data CSVs and `All_current_figures.pdf`. The workbook `results/baseline_20261126/forecast_inputs.xlsx` provides the exact archived demand projection for plotting.
+
+The set includes the updated two-stage workflow, population projection, demand adjustment, algorithm objective/intervals, runtime, allocation effort, 30-run distributions, search trajectories, budget rejection, station loads, assignments, a schematic network and community demand. The workflow retains the original input/forecasting/search structure but replaces obsolete fixed-point and globally optimal heuristic labels. The network uses abstract circular node positions, not inferred geographic coordinates. Old evaluator sensitivity plots are not relabelled as current experiments; unavailable generation-level rejection traces are not fabricated.
+
+中文：**原来的绘图功能没有删除**。主程序默认仍生成两张基础比较图；新增 `plot_paper_figures.py` 可以对已经跑完的结果一次导出14张完整图，不需要重跑30次实验。原始运行图也已归档。人口图和需求图按本次归档数据恢复，旧模型敏感性图未混入当前结果。

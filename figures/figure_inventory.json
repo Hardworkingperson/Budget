@@ -1,0 +1,72 @@
+[
+  {
+    "file": "01_framework.pdf",
+    "description": "Updated two-stage framework; supplied flowchart structure retained, with response consistency and separate benchmarks.",
+    "main_figure": true
+  },
+  {
+    "file": "02_population.pdf",
+    "description": "Five-year functional-state population projection, with Year 0 from the input workbook.",
+    "main_figure": false
+  },
+  {
+    "file": "03_demand.pdf",
+    "description": "Theoretical and continuous affordability-adjusted monthly demand by community.",
+    "main_figure": false
+  },
+  {
+    "file": "04_population_and_demand.pdf",
+    "description": "Population and demand panels restored for the main paper.",
+    "main_figure": true
+  },
+  {
+    "file": "05_algorithm_objective.pdf",
+    "description": "Mean final objective with 95% Student-t intervals, 30 runs per method; the policy reference is not the joint optimum.",
+    "main_figure": false
+  },
+  {
+    "file": "06_algorithm_runtime.pdf",
+    "description": "Mean elapsed time (s)",
+    "main_figure": false
+  },
+  {
+    "file": "07_allocation_evaluations.pdf",
+    "description": "Mean allocation evaluations",
+    "main_figure": false
+  },
+  {
+    "file": "08_multiseed_distribution.pdf",
+    "description": "All 30 observed final objectives per method; horizontal offsets only separate markers.",
+    "main_figure": false
+  },
+  {
+    "file": "09_search_trajectories.pdf",
+    "description": "Mean best-so-far trajectories and empirical 10th\u201390th percentiles; configurations have unequal generation budgets.",
+    "main_figure": false
+  },
+  {
+    "file": "10_budget_rejections.pdf",
+    "description": "Rejected unique plans (%)",
+    "main_figure": false
+  },
+  {
+    "file": "11_station_loads.pdf",
+    "description": "Validated joint-optimal station capacities, raw loads and effective loads.",
+    "main_figure": false
+  },
+  {
+    "file": "12_community_assignments.pdf",
+    "description": "Joint-optimal community assignments; annotated cells show operational scores.",
+    "main_figure": false
+  },
+  {
+    "file": "13_station_assignment_network.pdf",
+    "description": "Abstract network of joint-optimal assignments; node positions do not represent geography.",
+    "main_figure": false
+  },
+  {
+    "file": "14_demand_and_stations.pdf",
+    "description": "Adjusted daily demand and actual joint-optimal assigned station for each community.",
+    "main_figure": false
+  }
+]
